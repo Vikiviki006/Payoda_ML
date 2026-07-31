@@ -1,0 +1,136 @@
+# ==============================================================================
+# Unified Merged .gitignore for Payoda_ML (Hemlet_detection & Spaceship)
+# ==============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+build/
+dist/
+wheels/
+sdist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+var/
+share/python-wheels/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Operating System files
+Thumbs.db
+desktop.ini
+
+# Installer & Execution Logs / Temp files
+*.log
+temp/
+tmp/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Media & Data files
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.gz
+
+# Unit test & Coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+cover/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Machine Learning & Deep Learning Model Weights / Checkpoints
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.safetensors
+*.bin
+*.h5
+*.pkl
+
+# CatBoost Training Info
+catboost_info/
+**/catboost_info/
+
+# PyInstaller / Package Spec
+*.manifest
+*.spec
+
+# ------------------------------------------------------------------------------
+# Project-Specific Exclusions & Rules
+# ------------------------------------------------------------------------------
+
+# Helmet Detection Project & Hard-Hat Dataset
+dataset/
+**/dataset/
+dataset/annotations/
+dataset/images/
+dataset/yolo/
+dataset/helmet_dataset_path.txt
+Hemlet_detection/dataset/
+Hemlet_detection/dataset/*
+Hemlet_detection/dataset/annotations/
+Hemlet_detection/dataset/images/
+Hemlet_detection/dataset/yolo/
+Hemlet_detection/dataset/helmet_dataset_path.txt
+Hemlet_detection/runs/detect/train/
+Hemlet_detection/runs/detect/train/results.csv
+outputs/
+**/outputs/
+runs/*
+**/runs/*
+!runs/best.pt
+!**/runs/best.pt
+
+# Hard-Hat Dataset Files & Annotations
+*hard_hat*
+*hard-hat*
+*hardhat*
+*_hard_hat_*
+*_hard-hat_*
+
+# Spaceship Project
+Spaceship/data/
+Spaceship/output/
+Spaceship/catboost_info/

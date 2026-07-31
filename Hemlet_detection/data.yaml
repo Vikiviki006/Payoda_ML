@@ -1,0 +1,7 @@
+names:
+  0: helmet
+  1: head
+  2: person
+path: D:\Hemlet_detection\dataset\yolo
+train: images/train
+val: images/val

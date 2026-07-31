@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Dataset & Hard-Hat files
+dataset/
+dataset/*
+dataset/annotations/
+dataset/images/
+dataset/yolo/
+dataset/helmet_dataset_path.txt
+*hard_hat*
+*hard-hat*
+*hardhat*
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PyTorch / YOLO Model Checkpoints & Pretrained Weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.safetensors
+
+# Keep best model checkpoint
+!runs/best.pt
+
+# Output directories & predictions
+outputs/
+runs/*
+!runs/best.pt
+
+# Data, media & temporary uploads
+*.log
+temp/
+tmp/
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.gz
+
+# Operating System files
+Thumbs.db
+desktop.ini
